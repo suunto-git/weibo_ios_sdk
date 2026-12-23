@@ -1,0 +1,5 @@
+framework module WeiboSDK {
+  header "WeiboSDK.h"
+  header "WBHttpRequest.h"
+  export *
+}

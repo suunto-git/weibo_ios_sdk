@@ -1,0 +1,4 @@
+framework module WeiboSDK {
+  umbrella header "WeiboSDK.h"
+  export *
+}
